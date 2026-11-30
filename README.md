@@ -1,6 +1,6 @@
 # John JEAN
 
-Security researcher, group CTO, based in Paris. I audit source code and publish the results as detailed
+Security researcher, founder of Wargan, based in Paris. I audit source code and publish the results as detailed
 advisories after coordinated disclosure with the maintainers.
 
 Everything I publish lives on [johnjean.io](https://johnjean.io/). This account
