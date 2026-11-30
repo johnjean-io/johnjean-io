@@ -12,9 +12,11 @@ maintainers on request, and only to them.
 
 | Date | Project | Status | References |
 |---|---|---|---|
+| 2026-11 | [authentik <= 2026.8.6: authentication bypass in nginx forward auth](https://johnjean.io/advisories/authentik-nginx-forward-auth-bypass/) | fixed in 2026.8.7 and 2026.5.9 | [GHSA-55mc-jpww-xm3p](https://github.com/goauthentik/authentik/security/advisories/GHSA-55mc-jpww-xm3p) |
 | 2026-11 | [weborf <= 1.7: unauthenticated remote code execution](https://johnjean.io/advisories/weborf-unauthenticated-remote-code-execution/) | fixed in 1.8 | CVE pending |
 | 2026-10 | [chasquid <= 1.18.0: multiple unauthenticated remote DoS](https://johnjean.io/advisories/chasquid-unauthenticated-remote-dos/) | fixed in 1.19.0 | CVE pending, [GHSA-gxpq-7pw8-6jff](https://github.com/albertito/chasquid/security/advisories/GHSA-gxpq-7pw8-6jff), [GHSA-fpm2-hmv2-6j82](https://github.com/albertito/chasquid/security/advisories/GHSA-fpm2-hmv2-6j82) |
-| 2015-11 | [Amazon Pay SDK: payment notification forgery via unvalidated SigningCertURL](https://johnjean.io/advisories/amazon-api-cryptographic-verification/) | fixed in amzpayments (PrestaShop) | n/a |
+| 2023-04 | [Shoppingfeed <= 1.8.2: unauthenticated SQL injection in the product feed](https://johnjean.io/advisories/shoppingfeed-prestashop-sql-injection/) | fixed in 1.8.3 | [CVE-2023-28839](https://nvd.nist.gov/vuln/detail/CVE-2023-28839), [GHSA-vfmq-w777-qvcf](https://github.com/shoppingflux/module-prestashop/security/advisories/GHSA-vfmq-w777-qvcf) |
+| 2015-11 | [Amazon Pay SDK: payment notification forgery via unvalidated SigningCertURL](https://johnjean.io/advisories/amazon-api-cryptographic-verification/) | fixed in amzpayments (PrestaShop) | [APSA2016-01](https://web.archive.org/web/20170111161328/https://payments.amazon.com/help/202025050) |
 | 2013-05 | [Invision Power Board <= 3.4.4: admin account takeover leading to code execution](https://johnjean.io/advisories/invision-power-board-admin-account-takeover/) | fixed by the vendor | [CVE-2013-3725](https://nvd.nist.gov/vuln/detail/CVE-2013-3725) |
 | 2010-10 | [Facebook: XSS / CSRF worms on the social network](https://johnjean.io/advisories/facebook-xss-csrf-worms/) | fixed by Facebook | n/a |
 | 2006-10 | [PunBB <= 1.2.13: multiple vulnerabilities](https://johnjean.io/advisories/punbb-multiple-vulnerabilities/) | fixed in 1.2.14 | [CVE-2006-5735](https://nvd.nist.gov/vuln/detail/CVE-2006-5735), [CVE-2006-5736](https://nvd.nist.gov/vuln/detail/CVE-2006-5736), [CVE-2006-5737](https://nvd.nist.gov/vuln/detail/CVE-2006-5737) |
